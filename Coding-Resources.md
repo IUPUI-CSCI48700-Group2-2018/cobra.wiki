@@ -1,0 +1,2 @@
+- Pre-trained models: https://github.com/fchollet/deep-learning-models 
+- Keras: https://keras.io/
