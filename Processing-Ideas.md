@@ -1,0 +1,1 @@
+- Normalize images? Say we have a bright image of a Honda and a dim image of a Honda... The pixel intensities will be drastically different but what if we normalized the images to have similar intensities? If we treat each image as a vector or intensities, we could make each image of length 1? Other normalization ideas?
